@@ -30,7 +30,7 @@
         "model": "claude-agent/haiku",
         "variant": "low",
         "skills": ["gitops-repo-audit"],
-        "mcps": ["context7", "gh_grep"]
+        "mcps": ["atlassian", "context7", "gh_grep"]
       },
       "designer": {
         "model": "claude-agent/sonnet",

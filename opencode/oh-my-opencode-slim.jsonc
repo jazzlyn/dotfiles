@@ -30,7 +30,7 @@
         "model": "opencode-go/deepseek-v4.1-flash",
         "variant": "low",
         "skills": ["gitops-repo-audit"],
-        "mcps": ["context7", "gh_grep"]
+        "mcps": ["atlassian", "context7", "gh_grep"]
       },
       "designer": {
         "model": "opencode-go/deepseek-v4.1-flash",
