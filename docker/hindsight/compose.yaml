@@ -30,9 +30,6 @@ services:
       - "${HOST_BIND:-127.0.0.1}:${API_PORT:-8888}:8888"
       - "${HOST_BIND:-127.0.0.1}:${CP_PORT:-9999}:9999"
     # stack .env is for interpolation only; a variable reaches the container only when environment: lists it.
-    # Secrets come from the absolute env_files entry in docker/.doco-cd.coal.yaml (/etc/d...env,
-    # host-mounted into doco-cd) — not via env_file, so only the four listed vars are injected.
-    # Manual runs without doco-cd: docker compose --env-file /etc/d...env
     environment:
       TZ: Europe/Vienna
       # the four secrets, from the absolute env_files entry (see .doco-cd.coal.yaml)
