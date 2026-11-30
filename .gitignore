@@ -12,6 +12,8 @@ Thumbs.db
 # Env files
 .envrc
 .env
+# docker stack interpolation values (no secrets — those live in /etc/doco-cd/)
+!docker/hindsight/.env
 
 # .dotfiles Files
 .zcompdump
