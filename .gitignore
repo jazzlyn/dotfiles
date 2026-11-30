@@ -12,6 +12,7 @@ Thumbs.db
 # Env files
 .envrc
 .env
+!docker/hindsight/.env
 
 # .dotfiles Files
 .zcompdump

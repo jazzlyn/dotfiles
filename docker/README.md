@@ -34,3 +34,10 @@ docker compose --env-file docker/doco-cd/host.env -f docker/doco-cd/compose.yaml
 
 1. Create `docker/<name>/compose.yaml`
 2. Add an entry to `docker/.doco-cd.<host>.yaml`
+
+## Stack secrets
+
+Secrets can be either a sops file or a file on the host.
+
+If they are a file on the host, then the stacks `.doco-cd.<host>.yaml` lists the
+absolute path as an additional `env_files` entry.

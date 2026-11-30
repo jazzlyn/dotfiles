@@ -5,10 +5,10 @@ volumes:
 configs:
   poll-config.yml:
     content: |
-      # - url: https://github.com/jazzlyn/dotfiles
-      #   reference: main
-      #   target: ${TARGET}
-      #   interval: 180
+      - url: https://github.com/jazzlyn/dotfiles
+        reference: main
+        target: ${TARGET}
+        interval: 180
       - url: https://github.com/tyriis/home-ops
         reference: main
         target: ${TARGET}
@@ -49,4 +49,5 @@ services:
       - ALL
     volumes:
       - ${DOCKER_SOCKET:-/var/run/docker.sock}:/var/run/docker.sock
+      - ${DOCO_SECRETS_DIR:-/etc/doco-cd}:/etc/doco-cd:ro
       - data:/data
