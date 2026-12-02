@@ -15,11 +15,15 @@
         "model": "claude-agent/opus",
         "variant": "high",
         "skills": [
+          "bash-defensive-patterns",
           "github-actions-efficiency",
           "github-actions-hardening",
           "gitops-cluster-debug",
           "gitops-knowledge",
           "gitops-repo-audit",
+          "python-anti-patterns",
+          "python-design-patterns",
+          "python-testing-patterns",
           "renovate-review",
           "simplify",
           "terraform-style-guide"
@@ -42,10 +46,14 @@
         "model": "claude-agent/haiku",
         "variant": "high",
         "skills": [
+          "bash-defensive-patterns",
           "git-commit",
           "github-actions-efficiency",
           "github-actions-hardening",
           "gitops-knowledge",
+          "python-anti-patterns",
+          "python-design-patterns",
+          "python-testing-patterns",
           "pull-requests",
           "terraform-style-guide"
         ],

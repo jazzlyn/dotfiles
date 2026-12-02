@@ -48,18 +48,16 @@
   "default_agent": "orchestrator",
   "agents": {
     "build": {
-      "disabled": true,
-      "color": "#8E4EC6"
-    },
-    "general": {
       "disabled": true
     },
     "explore": {
       "disabled": true
     },
+    "general": {
+      "disabled": true
+    },
     "plan": {
-      "disabled": true,
-      "color": "#FFFF00"
+      "disabled": true
     },
     "title": {
       "model": {
