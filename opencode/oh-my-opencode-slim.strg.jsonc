@@ -6,8 +6,8 @@
   "presets": {
     "strg": {
       "orchestrator": {
-        "model": "claude-agent/sonnet",
-        "variant": "high",
+        "model": "claude-agent/opus",
+        "variant": "medium",
         "skills": ["*"],
         "mcps": ["*", "!context7"]
       },
@@ -38,7 +38,7 @@
       },
       "designer": {
         "model": "claude-agent/sonnet",
-        "variant": "medium",
+        "variant": "high",
         "skills": [],
         "mcps": []
       },
