@@ -119,6 +119,7 @@ tasks:
       - task: symlinks:bash
       - task: symlinks:git
       - task: symlinks:mise
+      - task: symlinks:apm
       - task: symlinks:openchamber
       - task: symlinks:hermes-backend
       - bun add -g @openchamber/web
@@ -130,6 +131,7 @@ tasks:
       - task: symlinks:bash
       - task: symlinks:git
       - task: symlinks:mise
+      - task: symlinks:apm
       - task: symlinks:podman
       - task: symlinks:openchamber
       - task: symlinks:strg

@@ -27,6 +27,12 @@ tasks:
     cmds:
       - ln -rsfT mise ~/.config/mise
 
+  apm:
+    desc: create apm symlinks
+    cmds:
+      - mkdir -p ~/.apm
+      - ln -rsfT apm/apm.yaml ~/.apm/apm.yml
+
   podman:
     desc: create podman symlinks
     cmds:

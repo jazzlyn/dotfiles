@@ -1,0 +1,41 @@
+---
+name: global
+version: 1.0.0
+targets: [hermes, opencode]
+dependencies:
+  apm:
+    - git: techtales-io/agents#main
+      path: skills/git-commit
+    - git: techtales-io/agents#main
+      path: skills/pull-requests
+    - git: techtales-io/agents#main
+      path: skills/renovate-review
+    # github
+    - git: github/awesome-copilot#main
+      skills:
+        - github-actions-hardening
+        - github-actions-efficiency
+    # fluxcd
+    - git: fluxcd/agent-skills#main
+      skills:
+        - gitops-cluster-debug
+        - gitops-knowledge
+        - gitops-repo-audit
+    # terraform
+    - git: hashicorp/agent-skills#main
+      path: plugins/terraform/skills/terraform-style-guide
+    # bash
+    - git: wshobson/agents#main
+      path: plugins/shell-scripting/skills/bash-defensive-patterns
+    # python
+    - git: wshobson/agents#main
+      path: plugins/python-development/skills/python-anti-patterns
+    - git: wshobson/agents#main
+      path: plugins/python-development/skills/python-design-patterns
+    - git: wshobson/agents#main
+      path: plugins/python-development/skills/python-testing-patterns
+executables:
+  deny:
+    fluxcd/agent-skills:
+      hooks: true
+      mcp: true
