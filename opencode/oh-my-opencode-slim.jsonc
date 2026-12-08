@@ -7,7 +7,7 @@
     "default": {
       "orchestrator": {
         "model": "opencode-go/claude-haiku-5-5",
-        "variant": "medium",
+        "variant": "high",
         "skills": ["*"],
         "mcps": ["*", "!context7"]
       },
