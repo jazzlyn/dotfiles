@@ -91,5 +91,8 @@
     }
   },
   "plugins": ["oh-my-opencode-slim"],
-  "disabled_providers": ["github-copilot", "opencode"]
+  "disabled_providers": ["github-copilot", "opencode"],
+  "websearch": {
+    "provider": "random"
+  }
 }
