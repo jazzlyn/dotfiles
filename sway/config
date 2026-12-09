@@ -13,6 +13,7 @@ include /etc/sway/config.d/*
     dwt enabled
     dwtp enabled
     natural_scroll disabled
+    scroll_method two_finger
     tap enabled
   }
   input "type:pointer" {
