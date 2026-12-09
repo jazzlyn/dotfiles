@@ -1,7 +1,7 @@
 ---
 name: global
 version: 1.0.0
-targets: [hermes, opencode]
+targets: [agent-skills, hermes, opencode]
 dependencies:
   apm:
     - git: techtales-io/agents#main
