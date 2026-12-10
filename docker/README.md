@@ -14,6 +14,12 @@ Following env variables can be set in `docker/doco-cd/<host>.env`:
 docker compose --env-file docker/doco-cd/host.env -f docker/doco-cd/compose.yaml up -d
 ```
 
+On `coal` (laptop), add the DNS pin override:
+
+```sh
+docker compose --env-file docker/doco-cd/coal.env -f docker/doco-cd/compose.yaml -f docker/doco-cd/coal.dns.yaml up -d
+```
+
 This runs the doco-cd agent, which:
 
 - polls the configured repos
