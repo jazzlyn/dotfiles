@@ -22,10 +22,6 @@ services:
     pids_limit: 512
     user: "${USER_ID:-1000}:${GROUP_ID:-1000}"
     restart: unless-stopped
-    # fixed resolvers: Docker keeps the host DNS from container start, which breaks after network/VPN switches
-    dns:
-      - 1.1.1.1
-      - 9.9.9.9
     # must exceed the 60 s shutdown wait in the image entrypoint /app/start-all.sh; a SIGKILL leaves tasks in processing
     stop_grace_period: 75s
     # embedded PostgreSQL requires shm_size >= 1g

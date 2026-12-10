@@ -1,0 +1,7 @@
+---
+# laptop only: fixed resolvers, Docker keeps the host DNS from container start, which breaks after network/VPN switches
+services:
+  hindsight:
+    dns:
+      - 1.1.1.1
+      - 9.9.9.9

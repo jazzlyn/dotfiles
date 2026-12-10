@@ -1,6 +1,9 @@
 ---
 name: hindsight
 working_dir: docker/hindsight
+compose_files:
+  - compose.yaml
+  - coal.dns.yaml
 env_files:
   - .env
   - /etc/doco-cd/hindsight.env
