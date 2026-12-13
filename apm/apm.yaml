@@ -5,11 +5,12 @@ targets: [agent-skills, hermes]
 dependencies:
   apm:
     - git: techtales-io/agents#main
-      path: skills/git-commit
-    - git: techtales-io/agents#main
-      path: skills/pull-requests
-    - git: techtales-io/agents#main
-      path: skills/renovate-review
+      skills:
+        - brainstorming
+        - git-commit
+        - pull-requests
+        - renovate-review
+        - writing-plans
     # github
     - git: github/awesome-copilot#main
       skills:
