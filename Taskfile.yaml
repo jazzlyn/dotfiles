@@ -36,6 +36,7 @@ tasks:
       - task: install:sway
       - task: install:productivity
       - task: install:devtools
+      - task: symlinks:systemd-user
       - task: symlinks:zsh
       - task: symlinks:git
       - task: symlinks:mise
@@ -57,6 +58,7 @@ tasks:
       - task: install:productivity
       - task: install:strg
       - task: install:devtools
+      - task: symlinks:systemd-user
       - task: symlinks:zsh
       - task: symlinks:git
       - task: symlinks:mise
@@ -80,6 +82,7 @@ tasks:
       - task: install:productivity
       - task: install:devtools
       - task: install:gaming
+      - task: symlinks:systemd-user
       - task: symlinks:zsh
       - task: symlinks:git
       - task: symlinks:mise
@@ -101,6 +104,7 @@ tasks:
       - task: install:productivity
       - task: install:devtools
       - task: install:gaming
+      - task: symlinks:systemd-user
       - task: symlinks:zsh
       - task: symlinks:git
       - task: symlinks:mise
@@ -116,6 +120,7 @@ tasks:
       - task: install:system
       - task: install:devtools
       - task: install:sysutils
+      - task: symlinks:systemd-user
       - task: symlinks:bash
       - task: symlinks:git
       - task: symlinks:mise
@@ -128,6 +133,7 @@ tasks:
   setup-assistant:
     desc: setup assistant (run as separate non-root user)
     cmds:
+      - task: symlinks:systemd-user
       - task: symlinks:bash
       - task: symlinks:git
       - task: symlinks:mise
@@ -142,6 +148,7 @@ tasks:
     desc: setup workstation
     cmds:
       - task: install:workstation
+      - task: symlinks:systemd-user
       - task: symlinks:zsh
       - task: symlinks:git
       - task: symlinks:mise

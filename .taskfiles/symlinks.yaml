@@ -3,6 +3,11 @@
 version: "3"
 
 tasks:
+  systemd-user:
+    desc: create systemd user manager config symlink
+    cmds:
+      - ln -rsfT systemd/user.conf ~/.config/systemd/user.conf
+
   zsh:
     desc: create zsh symlinks
     cmds:
@@ -59,6 +64,7 @@ tasks:
     desc: create hermes backend symlinks (headless backend service)
     cmds:
       - systemctl --user link hermes/hermes.service
+      - systemctl --user link hermes/hermes-gateway.service
 
   hermes-desktop:
     desc: create hermes desktop symlinks (client launcher)
