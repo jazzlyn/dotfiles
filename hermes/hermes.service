@@ -12,6 +12,7 @@ ExecStart=%h/.local/bin/hermes serve --host 0.0.0.0 --port 9119 --skip-build
 Restart=always
 RestartSec=5
 RestartPreventExitStatus=78
+LogLevelMax=warning
 
 [Install]
 WantedBy=default.target

@@ -3,6 +3,11 @@
 version: "3"
 
 tasks:
+  systemd-user:
+    desc: create systemd user manager config symlink
+    cmds:
+      - ln -rsfT systemd/user.conf ~/.config/systemd/user.conf
+
   zsh:
     desc: create zsh symlinks
     cmds:
