@@ -64,6 +64,7 @@ tasks:
     desc: create hermes backend symlinks (headless backend service)
     cmds:
       - systemctl --user link hermes/hermes.service
+      - systemctl --user link hermes/hermes-gateway.service
 
   hermes-desktop:
     desc: create hermes desktop symlinks (client launcher)
