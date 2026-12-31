@@ -98,6 +98,7 @@ tasks:
     cmds:
       - yay -Sy --needed --noconfirm
         bind
+        bluez
         bluez-utils
         btrfs-progs
         btop
@@ -150,6 +151,8 @@ tasks:
     internal: true
     cmds:
       - yay -Sy --needed --noconfirm
+        bluedevil
+        dolphin
         konsole
         kscreen
         plasma-desktop
